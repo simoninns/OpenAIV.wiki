@@ -18,11 +18,13 @@ Each field represents the following information:
 * father - pointer to parent hierarchical record (or 0 if root)
 * pic - unused
 * text - pointer to text item address (for level 2 node essay)
-* title - a string describing the hierarchy record (1 byte indicating the length of the string, followed by 31 characters (padded))
+* title - a string describing the hierarchy record
 * bottomflag - A flag indicating if HDPs are hierarchy or names pointers (0 = false, 128 = true)
 * level - the level number to which the record belongs in the hierarchy
 * HDPs - Hierarchy Descendant Pointers (pointers to either child hierarchy records or names records)
 * xrefs - pointer to cross-references
+
+Note: title is a BCPL format string.  The first byte indicates the length of the string and the remaining bytes contain the string itself.
 
 Note: If bottomFlag is false; the record is not at the bottom of the hierarchy, therefore the HDPs are child hierarchy records (otherwise the HDPs are names records).
 
