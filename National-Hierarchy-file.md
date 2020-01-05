@@ -41,35 +41,9 @@ $(
    g.dh.read (g.nt.thes.handle, p32, d+doff/bytesperword,
                                           num.recs * m.nt.thes.rec.size)
 $)
-
-
-/**
-         proc G.NT.READ.ITEM.REC (rec.num32, dest, dest.offset)
-              ------------------
-
-         Reads one item names file record, given by its record
-         number 'rec.num32' to a data buffer specified by 'dest %
-         dest.offset'.
-
-         'dest.offset' must be word-aligned.  The record size is
-         defined byt the manifest 'm.nt.item.rec.size'.
-**/
-
-let g.nt.read.item.rec (recno32, d, doff) be
-$(
-   let t32 = vec 1         // item record size, then file pointer
-
-   $<DEBUG
-   if doff REM bytesperword ~= 0 do
-      collapse ("item", doff)
-   $>DEBUG
-
-//   g.ut.set32 (m.nt.NAMES.rec.size, 0, t32)
-//   g.ut.mul32 (recno32, t32)       // record number -> byte offset
-   g.dh.read.names.rec (g.nt.names.handle, recno32, d+doff/bytesperword, 
-                                                           m.nt.NAMES.rec.size)
-$)
 ```
+
+Show list of descendant hierarchy terms:
 
 ```
 /**
