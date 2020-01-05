@@ -4,12 +4,12 @@ The National Domesday retrieval system can be broadly split into two main parts.
 ## National data files
 There are 6 types of data files used by National:
 
-* [Gallery file](Gallery-file)
-* [Gazetteer file](Gazetteer-file)
-* [Hierarchy file](Hierarchy-file)
-* [Index file](Index-file)
-* [Mapdata file](Mapdata-file)
-* [Names file](Names-file)
+* [Gallery file](National-Gallery-file)
+* [Gazetteer file](National-Gazetteer-file)
+* [Hierarchy file](National-Hierarchy-file)
+* [Index file](National-Index-file)
+* [Mapdata file](National-Mapdata-file)
+* [Names file](National-Names-file)
 
 ## Overlays
 The 'overlays' are the various user-interface elements available.  Each overlay will interact with one or more files.
