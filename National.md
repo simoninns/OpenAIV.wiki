@@ -4,6 +4,7 @@ The National Domesday retrieval system can be broadly split into two main parts.
 ## National data files
 There are 6 types of data files used by National:
 
+* [Essay file](National-Essay-file)
 * [Gallery file](National-Gallery-file)
 * [Gazetteer file](National-Gazetteer-file)
 * [Hierarchy file](National-Hierarchy-file)
