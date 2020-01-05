@@ -5,12 +5,12 @@
 
 ## Technical
 - [National](technical/National)
-    - [Gallery file](technical/national/Gallery-file.md)
-    - [Gazetteer file](technical/national/Gazetter-file.md)
-    - [Hierarchy file](technical/national/Hierarchy-file.md)
-    - [Index file](technical/national/Index-file.md)
-    - [Mapdata file](technical/national/Mapdata-file.md)
-    - [Names file](technical/national/Names-file.md)
+    - [Gallery file](technical/national-folder/Gallery-file)
+    - [Gazetteer file](technical/national-folder/Gazetter-file)
+    - [Hierarchy file](technical/national-folder/Hierarchy-file)
+    - [Index file](technical/national-folder/Index-file)
+    - [Mapdata file](technical/national-folder/Mapdata-file)
+    - [Names file](technical/national-folder/Names-file)
 - [Community](technical/Community)
 
 ## Support
