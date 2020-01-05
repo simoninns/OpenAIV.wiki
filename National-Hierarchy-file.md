@@ -2,7 +2,16 @@
 The hierarchy file contains a hierarchical tree of subject headings and is used to navigate the National data.  As well as subject headings the hierarchy file also contains pointers to the names file indicating the 'bottom-level item names'. 
 
 # Data structure
-TBA
+The hierarchy file contains fixed length records of 128 bytes each.
+
+* 0-3: father record - 32 bit word
+* 6-9: essay address - 32-bit word
+* 10: text label length - 1 byte
+* 11-41: text label 
+* 42: bottom flag - 1 byte
+* 43: level - 1 byte
+* 44-123: descendant pointers (32-bit word each, -1 is end of list)
+* 124-127: Cross reference pointer - 32-bit word
 
 # BCPL references
 
