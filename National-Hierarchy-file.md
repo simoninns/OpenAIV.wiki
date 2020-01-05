@@ -3,6 +3,9 @@ The hierarchy file contains a hierarchical tree of subject headings and is used 
 
 In the same file, after the hierarchy records there are a number of cross-reference records (xrefs) which provide cross-reference information to guide a user between related topics.
 
+# File name
+The hierarchy file is named "HIERARCHY".
+
 # Data structure
 The hierarchy file contains fixed length records of 128 bytes each made up of the following fields:
 * 000: 4 bytes - father
