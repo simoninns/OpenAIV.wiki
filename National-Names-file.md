@@ -5,6 +5,20 @@ The item names file contains the bottom-level item names, the type of item and a
 TBA
 
 # BCPL references
+File structure from BCPL headers:
+
+```
+// offsets into Item record
+m.nt.itemname     = 0    // 31 bytes of name
+m.nt.itemtype     = 31   // offset of type byte in item record
+m.nt.itemaddr     = 32   // 4 for itemaddress: 32 bit
+
+// size of Item record
+m.nt.item.rec.size  = 36  //
+// size of NAMES item record
+m.nt.NAMES.rec.size = 40  // MH 27.7.87
+```
+
 The names file is read by the following BCPL:
 
 ```
