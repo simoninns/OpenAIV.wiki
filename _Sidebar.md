@@ -1,20 +1,20 @@
 - [Home](Home)
 
 ## Installation
-- [Installation](installation/Installation)
+- [Installation](Installation)
 
 ## Technical
-- [National](technical/National)
-    - [Gallery file](technical/National-Gallery-file)
-    - [Gazetteer file](technical/National-Gazetter-file)
-    - [Hierarchy file](technical/National-Hierarchy-file)
-    - [Index file](technical/National-Index-file)
-    - [Mapdata file](technical/National-Mapdata-file)
-    - [Names file](technical/National-Names-file)
-- [Community](technical/Community)
+- [National](National)
+    - [Gallery file](National-Gallery-file)
+    - [Gazetteer file](National-Gazetter-file)
+    - [Hierarchy file](National-Hierarchy-file)
+    - [Index file](National-Index-file)
+    - [Mapdata file](National-Mapdata-file)
+    - [Names file](National-Names-file)
+- [Community](Community)
 
 ## Support
-- [Submitting a bug report](support/Submitting-a-bug-report)
-- [Freenode IRC channel](support/IRC-channel)
-- [Facebook](support/Facebook-group)
-- [Donations](support/Donations)
+- [Submitting a bug report](Submitting-a-bug-report)
+- [Freenode IRC channel](IRC-channel)
+- [Facebook](Facebook-group)
+- [Donations](Donations)
