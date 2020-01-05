@@ -25,6 +25,27 @@ Note: itemname is a BCPL format string.  The first byte indicates the length of 
 # BCPL notes
 
 ```
+   m.ne.scaplen   = 30   // no. of chars in shortcaption
+   m.ne.lcaplen   = 39   // no. of chars per line in long caption
+   m.ne.capsize1  = 8    // no. of lines in 'long' long captions
+   m.ne.capsize2  = 4    // no. of lines in 'shorter' long captions
+   m.ne.nolines   = 22   // no. of lines in page
+   m.ne.maxtitles = 20   // no. of titles on page
+   m.ne.maxpage   = 99   // max. page no on Contents page
+
+   m.ne.dataset.header.size = 28  // byte offset in dataset to picture data   
+   m.ne.photo.data.size     = 200 // bytes      
+   m.ne.page.no.offset      = 228 // byte offset in dataset to no. of pages  
+                             
+   m.ne.article.title.offset = m.ne.page.no.offset + 2 // see data struct spec.
+   m.ne.title.size = 30  // bytes in a title   
+   m.ne.phosize    = 25  // no. of picture data chunks in the photo area
+   m.ne.rsize      = 8   // byte size of a photo data record
+```
+
+and some more...
+
+```
 /**
          G.NE.ESSINI - Initialization routine for National Essay
          -------------------------------------------------------
