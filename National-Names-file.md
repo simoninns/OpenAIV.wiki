@@ -14,6 +14,8 @@ Each field represents the following information:
 * itemtype - the type number of the item (see below)
 * itemaddress - the address of the item (the file to which the address points depends upon itemtype) 
 
+Note: itemname is a BCPL format string.  The first byte indicates the length of the string and the remaining bytes contain the string itself.
+
 The item types are as follows:
 
 * Gmap - type 1 (data map)
