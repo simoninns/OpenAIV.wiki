@@ -1,6 +1,9 @@
 # Overview
 The item names file contains the bottom-level item names, the type of item and a pointer to the item in another file.
 
+# File name
+The names file is named "NAMES".
+
 # Data structure
 The names file contains fixed length records of 36 bytes each made up of the following fields:
 
