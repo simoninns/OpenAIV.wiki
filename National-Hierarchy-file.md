@@ -19,7 +19,7 @@ Each field represents the following information:
 * pic - unused
 * text - pointer to text item address (for level 2 node essay)
 * title - a string describing the hierarchy record (1 byte indicating the length of the string, followed by 31 characters (padded))
-* bottomflag - A flag indicating if HDPs are hierarchy or names pointers (0 = false, >0 = true)
+* bottomflag - A flag indicating if HDPs are hierarchy or names pointers (0 = false, 128 = true)
 * level - the level number to which the record belongs in the hierarchy
 * HDPs - Hierarchy Descendant Pointers (pointers to either child hierarchy records or names records)
 * xrefs - pointer to cross-references
