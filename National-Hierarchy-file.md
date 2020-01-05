@@ -13,14 +13,14 @@ The hierarchy file contains fixed length records of 128 bytes each.
 * 044: 80 bytes - HDPs
 * 124: 4 bytes - xrefs
 
-father - pointer to parent hierarchical record (or 0 if root)
-pic - unused
-text - pointer to text item address (for level 2 node essay)
-title - a string describing the hierarchy record (1 byte indicating the length of the string, followed by 31 characters (padded))
-bottomflag - A flag indicating if HDPs are hierarchy or names pointers (0 = false, >0 = true)
-level - the level number to which the record belongs in the hierarchy
-HDPs - Hierarchy Descendant Pointers (pointers to either child hierarchy records or names records)
-xrefs - pointer to cross-references
+* father - pointer to parent hierarchical record (or 0 if root)
+* pic - unused
+* text - pointer to text item address (for level 2 node essay)
+* title - a string describing the hierarchy record (1 byte indicating the length of the string, followed by 31 characters (padded))
+* bottomflag - A flag indicating if HDPs are hierarchy or names pointers (0 = false, >0 = true)
+* level - the level number to which the record belongs in the hierarchy
+* HDPs - Hierarchy Descendant Pointers (pointers to either child hierarchy records or names records)
+* xrefs - pointer to cross-references
 
 Note: If bottomFlag is false; the record is not at the bottom of the hierarchy, therefore the HDPs are child hierarchy records (otherwise the HDPs are names records).
 
