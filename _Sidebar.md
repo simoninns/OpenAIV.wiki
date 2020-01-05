@@ -6,7 +6,7 @@
 ## Technical
 - [National](National)
     - [Gallery file](National-Gallery-file)
-    - [Gazetteer file](National-Gazetter-file)
+    - [Gazetteer file](National-Gazetteer-file)
     - [Hierarchy file](National-Hierarchy-file)
     - [Index file](National-Index-file)
     - [Mapdata file](National-Mapdata-file)
