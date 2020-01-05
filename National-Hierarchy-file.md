@@ -37,3 +37,6 @@ Cross-references are a list of other hierarchy records that are related to the c
 
 The first two bytes at the location indicate how many cross-reference items are available.  Each available cross-reference item is a 4 byte pointer and are stored sequentially one after another.
 
+Note that the cross-references are stored in the hierarchy record file (after the hierarchy records have finished).
+
+
