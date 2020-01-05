@@ -4,16 +4,54 @@ The hierarchy file contains a hierarchical tree of subject headings and is used 
 # Data structure
 The hierarchy file contains fixed length records of 128 bytes each.
 
-* 0-3: father record - 32 bit word
-* 6-9: essay address - 32-bit word
-* 10: text label length - 1 byte
-* 11-41: text label 
-* 42: bottom flag - 1 byte
-* 43: level - 1 byte
-* 44-123: descendant pointers (32-bit word each, -1 is end of list)
-* 124-127: Cross reference pointer - 32-bit word
+* 000: 4 bytes - father
+* 004: 2 bytes - pic
+* 006: 4 bytes - text
+* 010: 32 bytes - title
+* 042: 1 byte - bottomflag
+* 043: 1 byte - level
+* 044: 80 bytes - HDPs
+* 124: 4 bytes - xrefs
+
+father - pointer to parent hierarchical record (or 0 if root)
+pic - unused
+text - pointer to text item address (for level 2 node essay)
+title - a string describing the hierarchy record (1 byte indicating the length of the string, followed by 31 characters (padded))
+bottomflag - A flag indicating if HDPs are hierarchy or names pointers (0 = false, >0 = true)
+level - the level number to which the record belongs in the hierarchy
+HDPs - Hierarchy Descendant Pointers (pointers to either child hierarchy records or names records)
+xrefs - pointer to cross-references
+
+Note: If bottomFlag is false; the record is not at the bottom of the hierarchy, therefore the HDPs are child hierarchy records (otherwise the HDPs are names records).
+
+HDPs are record numbers and therefore must be multiplied by the record length to get the absolute file location.
 
 # BCPL references
+
+Header reference for data structure:
+
+```
+// offsets into Thesaurus record in bytes
+// see Data Structures Spec.
+m.nt.father       = 0   // 4  father record 32 bit offset
+m.nt.pic          = 4   // 2  unused
+m.nt.text         = 6   // 4  text itemaddress for level2 node essay
+m.nt.title        = 10  // 32 for title string: len, 30 chars, pad => BCPL
+                        //   string but NOT necessarily 4 byte aligned
+m.nt.bottomflag   = 42  // 1  bottom level flag: value 128 => bottom level
+m.nt.level        = 43  // 1  level: thesaurus level
+m.nt.HDPs         = 44  // 20 * 4 heir. descendent ptrs: 32 bit offsets
+
+m.nt.xref         = 124 // 4 for xref area pointer: 32 bit offset
+
+// size of Thesaurus (=hierarchy file) record in bytes
+m.nt.thes.rec.size= 128
+
+// size of a heirarchy descendant pointer
+m.nt.HDPsize      = 4
+// number of heirarchy descendant pointers
+m.nt.numHDPs      = 20
+```
 
 The following BCPL reads the hierarchy file:
 
