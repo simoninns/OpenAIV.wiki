@@ -38,6 +38,6 @@ Each field represents the following information:
 Note: the strings for titles and pages are fixed length (i.e. they are not BCPL strings).
 
 ## Photo data
-The photo data field is 200 bytes.  This represents 25 possible photo references in the text essay (which are linked in order using '[Photo reference]' in the text.  Each entry represents the item address for the photo (note: a 'photo' in this case is a still-frame from the National LaserDisc).
+The photo data field is 200 bytes.  This represents 25 possible photo references in the text essay (which are linked in order using '[Photo reference]' in the text).  Each entry represents the item address for the photo (note: a 'photo' in this case is a still-frame from the National LaserDisc).
 
 Actual decoding information needs to be added here...
