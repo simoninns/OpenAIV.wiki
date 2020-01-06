@@ -6,13 +6,7 @@ The essay file is split into two data files named "DATA1" and "DATA2".
 
 The item address is contiguous (as if the two data files were joined one after another), so the right data file has to be chosen (and the address offset adjusted).
 
-BCPL example:
-```
-IAL := g.ut.get32( g.context+m.itemaddress, @IAH ) // extract address
-   g.ne.s!m.ne.text.is.data2 := (IAH & #x8000) ~= 0   // set flag
-   IAH := IAH & #x7FFF                                // strip top bit
-   g.ut.set32 (IAL, IAH, g.ne.s+m.ne.itemaddress )    // and save it
-```
+The item address is a 32-bit word and is split into two 16-bit words (high-address and low-address).  If the high-address AND 0x8000 is not equal to 1, strip the top bit (high-address AND 0x7FFF), reassemble the 32-bit item address, and use DATA2 as the source file.
 
 # Data structure
 The essay file contains variable length records based on the number of pages represented by the record.
