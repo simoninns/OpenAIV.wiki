@@ -67,7 +67,19 @@ For example:
 ```
 
 # Picture set records
-TBA
+## Overview
+The picture set records contain collections of pictures included in the National data.
+
+## Data structure
+The picture set records are variable length records based on the number of pictures included in the picture set represented by the record.
+
+* 000: 28 bytes - dataset header
+* 028: 1 byte - number of pictures
+
+Each field represents the following information:
+
+* dataset header - unused
+* number of pictures - the number of pictures included in the picture set
 
 # Data set records
 TBA
