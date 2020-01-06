@@ -29,10 +29,15 @@ The essay file contains variable length records based on the number of pages rep
 Each field represents the following information:
 
 * dataset header - unused
-* photo data - unused
+* photo data - 25 fields of 8 bytes each.  See below.
 * number of pages - the number of page titles and pages
 * essay title - the title of the essay
 * page title - the title of the page
 * page - a page of essay content
 
 Note: the strings for titles and pages are fixed length (i.e. they are not BCPL strings).
+
+## Photo data
+The photo data field is 200 bytes.  This represents 25 possible photo references in the text essay (which are linked in order using '[Photo reference]' in the text.  Each entry represents the item address for the photo (note: a 'photo' in this case is a still-frame from the National LaserDisc).
+
+Actual decoding information needs to be added here...
