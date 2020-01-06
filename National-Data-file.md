@@ -11,8 +11,6 @@ Also (possibly - need to confirm):
 * Walk records (Walk)
 * Film records (Film)
 
-The essay file contains the collection of text-essays included in the National data.
-
 # File name
 The data file is split into two data files named "DATA1" and "DATA2".
 
@@ -29,6 +27,9 @@ if (itemAddress & 0x80000000) {
 ```
 
 # Essay records
+## Overview
+The essay records contains the collection of text-essays included in the National data.
+
 ## Data structure
 The essay records are variable length records based on the number of pages represented by the record.
 
