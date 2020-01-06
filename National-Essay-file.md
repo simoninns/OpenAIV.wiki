@@ -41,3 +41,13 @@ Note: the strings for titles and pages are fixed length (i.e. they are not BCPL 
 The photo data field is 200 bytes.  This represents 25 possible photo references in the text essay (which are linked in order using '[Photo reference]' in the text).  Each entry represents the item address for the photo (note: a 'photo' in this case is a still-frame from the National LaserDisc).
 
 Actual decoding information needs to be added here...
+
+# Page mark-up
+The essay pages generally contain ASCII text, however some mark up is supported.  Curly brackets (i.e. "{}") are used to indicate part of the text is a title.  Links to other items are marked using square brackets (i.e. "[]").
+
+For example:
+
+```
+{This is an essay header}
+[Click me for a photo]
+```
