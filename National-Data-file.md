@@ -94,9 +94,29 @@ numberOfPictures = lengthBitAndNumberOfPictures & 0x7FFF;
 longCaptionLengthFlag = (lengthBitAndNumberOfPictures & 0x8000 >> 15);
 ```
 
-
 # Data set records
+## Overview
+Data set records are collections of related data that can be represented using charts.  Note that this does not include mappable data sets (data that can be represented geographically); as that has it's own type.
+
+## Data structure
 TBA
+
+### Chart types
+The possible types of charts used to represent the data sets are as follows:
+
+* 1  Simple bar chart
+* 2  Back to back bar chart
+* 3  Stacked bar chart - not implemented
+* 4  Adjusted Back to Back chart - not implemented
+* 5  Adjusted stacked chart - not implemented
+* 6  Looping Stacked Bar Chart
+* 7  Pie chart
+* 8  Single line Time Series Line Graph
+* 9  Scattergram - not implemented
+* 10 Multi-line Time Series Line Graph
+
+# Notes:
+
 
 # Mappable data set records
 TBA
