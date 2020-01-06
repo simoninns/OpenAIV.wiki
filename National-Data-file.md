@@ -1,8 +1,15 @@
 # Overview
+The data file contains a number of different record types:
+
+* Essay records (Text)
+* Picture set records (Pic.)
+* Data set records (Data)
+* Mappable data set records (Maps)
+
 The essay file contains the collection of text-essays included in the National data.
 
 # File name
-The essay file is split into two data files named "DATA1" and "DATA2".
+The data file is split into two data files named "DATA1" and "DATA2".
 
 The item address is contiguous (as if the two data files were joined one after another), so the right data file has to be chosen (and the address offset adjusted).
 
@@ -16,8 +23,9 @@ if (itemAddress & 0x80000000) {
 }
 ```
 
-# Data structure
-The essay file contains variable length records based on the number of pages represented by the record.
+# Essay records
+## Data structure
+The essay records are variable length records based on the number of pages represented by the record.
 
 * 000: 28 bytes - dataset header
 * 028: 200 bytes - photo data
@@ -42,7 +50,7 @@ The photo data field is 200 bytes.  This represents 25 possible photo references
 
 Actual decoding information needs to be added here...
 
-# Page mark-up
+## Page mark-up
 The essay pages generally contain ASCII text, however some mark up is supported.  Curly brackets (i.e. "{}") are used to indicate part of the text is a title.  Links to other items are marked using square brackets (i.e. "[]").
 
 For example:
@@ -51,3 +59,12 @@ For example:
 {This is an essay header}
 [Click me for a photo]
 ```
+
+# Picture set records
+TBA
+
+# Data set records
+TBA
+
+# Mappable data set records
+TBA
