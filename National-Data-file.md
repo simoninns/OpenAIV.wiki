@@ -75,11 +75,19 @@ The picture set records are variable length records based on the number of pictu
 
 * 000: 28 bytes - dataset header
 * 028: 1 byte - number of pictures
+* 029: 1 byte - unknown?
+* 030: 2 bytes * number of pictures - frame numbers
+* ---: 30 bytes * number of pictures - short captions
+* ---: 156 or 312 bytes * number of pictures - long captions
 
 Each field represents the following information:
 
 * dataset header - unused
 * number of pictures - the number of pictures included in the picture set
+* unknown - I don't know what this is for
+* frame numbers - LaserDisc frame numbers for the picture
+* short captions - a short description of the picture
+* long captions - a long description of the picture
 
 # Data set records
 TBA
