@@ -47,7 +47,7 @@ Each field represents the following information:
 * number of pages - the number of page titles and pages
 * essay title - the title of the essay
 * page title - the title of the page
-* page - a page of essay content
+* page - a page of essay content (formatted as 39 characters per line)
 
 Note: the strings for titles and pages are fixed length (i.e. they are not BCPL strings).
 
@@ -87,7 +87,7 @@ Each field represents the following information:
 * long caption length flag - 0 = 156 bytes, >0 = 312 bytes per long caption
 * frame numbers - LaserDisc frame numbers for the picture
 * short captions - a short description of the picture
-* long captions - a long description of the picture
+* long captions - a long description of the picture (formatted as 39 characters per line)
 
 # Data set records
 TBA
