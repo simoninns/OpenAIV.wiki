@@ -6,7 +6,7 @@ The essay file is split into two data files named "DATA1" and "DATA2".
 
 The item address is contiguous (as if the two data files were joined one after another), so the right data file has to be chosen (and the address offset adjusted).
 
-File selection is performed by examining the item address and using DATA2 if the most-significant bit is set.  For example (in C++):
+File selection is performed by examining the item address and using DATA2 if the most-significant bit is set.  If DATA2 is used, the high-bit must be stripped in order for the item address to be correct. For example (in C++):
 
 ```
 qint32 targetFile = 1; // Use DATA1
