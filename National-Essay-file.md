@@ -6,7 +6,15 @@ The essay file is split into two data files named "DATA1" and "DATA2".
 
 The item address is contiguous (as if the two data files were joined one after another), so the right data file has to be chosen (and the address offset adjusted).
 
-The item address is a 32-bit word and is split into two 16-bit words (high-address and low-address).  If the high-address AND 0x8000 is not equal to 1, strip the top bit (high-address AND 0x7FFF), reassemble the 32-bit item address, and use DATA2 as the source file.
+File selection is performed by examining the item address and using DATA2 if the most-significant bit is set.  For example (in C++):
+
+```
+qint32 targetFile = 1; // Use DATA1
+if (itemAddress & 0x80000000) {
+    targetFile = 2; // Use DATA2
+    itemAddress = itemAddress & 0x7FFFFFFF;
+}
+```
 
 # Data structure
 The essay file contains variable length records based on the number of pages represented by the record.
