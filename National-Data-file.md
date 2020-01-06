@@ -6,6 +6,11 @@ The data file contains a number of different record types:
 * Data set records (Data)
 * Mappable data set records (Maps)
 
+Also (possibly - need to confirm):
+
+* Walk records (Walk)
+* Film records (Film)
+
 The essay file contains the collection of text-essays included in the National data.
 
 # File name
