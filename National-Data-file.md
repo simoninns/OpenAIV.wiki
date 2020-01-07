@@ -90,8 +90,8 @@ Each field represents the following information:
 
 The number of pictures is 15 bits; the top bit is the 'length of long caption flag', for example:
 ```
-numberOfPictures = lengthBitAndNumberOfPictures & 0x7FFF;
-longCaptionLengthFlag = (lengthBitAndNumberOfPictures & 0x8000 >> 15);
+qint32 numberOfPictures = lengthBitAndNumberOfPictures & 0x7FFF;
+bool longCaptionFlag = (lengthBitAndNumberOfPictures & 0x8000) ? true : false;
 ```
 
 # Data set records
