@@ -128,9 +128,6 @@ Each field represents the following information:
 * default display method - The default type of chart to use for the dataset (see chart types below)
 * colour set - The Colour set to use for the chart (not sure how to interpret this - notes say "BBC Colours")
 
-## Data structure
-TBA
-
 ### Chart types
 The possible types of charts used to represent the data sets are as follows:
 
