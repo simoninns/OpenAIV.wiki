@@ -99,9 +99,11 @@ bool longCaptionFlag = (lengthBitAndNumberOfPictures & 0x8000) ? true : false;
 Data set records are collections of related data that can be represented using charts.  Note that this does not include mappable data sets (data that can be represented geographically); as that has it's own type.
 
 ## Data structure
-The data set records are variable length records based on the number of variables and the amount of data:
+The data set records are variable length records based on the number of variables and the amount of data.
 
-* 000: 28 bytes - dataset header
+The dataset header is 28 bytes long and is followed by the 56 byte data chart header (total 84 bytes):
+
+* 000-027: 28 bytes - dataset header
 * 028: 1 byte - number of dimensions/variables
 * 029: 24 bytes - unused?
 * 054: 4 bytes - offset to data area
@@ -110,9 +112,10 @@ The data set records are variable length records based on the number of variable
 * 060: 4 bytes - normalizing factor
 * 064: 1 byte - normalizing type flag
 * 065: 1 byte - scaling factor type flag
-* 066: 10 bytes - supported chart type flags (10 flags)
-* 076: 1 byte - default display method
-* 077: 3 bytes - colour set
+* 066: 4 bytes - unused
+* 070: 10 bytes - supported chart type flags (10 flags)
+* 080: 1 byte - default display method
+* 081: 3 bytes - colour set
 
 Each field represents the following information:
 
