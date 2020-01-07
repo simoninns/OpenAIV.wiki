@@ -103,7 +103,7 @@ The data set records are variable length records based on the number of variable
 
 The dataset header is 28 bytes long and is followed by the 56 byte data chart header (total 84 bytes):
 
-* 000-027: 28 bytes - dataset header
+* 000: 28 bytes - dataset header
 * 028: 25 bytes - number of dimensions/variables
 * 054: 4 bytes - offset to data area
 * 058: 1 byte - datum size
@@ -118,7 +118,7 @@ The dataset header is 28 bytes long and is followed by the 56 byte data chart he
 
 Each field represents the following information:
 
-* dataset header - unused
+* dataset header - bytes 2 to 5 contain the 32 bit item address of the dataset's footnotes (pointer to an essay record)
 * number of dimensions/variables - Number of variables in the dataset (represented by each non-zero byte) - dimensions in the variables (represented by the value of the non-zero bytes)
 * offset to data area - The byte offset to the data area
 * datum size - Number of bytes per datum in the data area (1,2 or 4)
