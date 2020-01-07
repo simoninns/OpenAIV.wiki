@@ -30,3 +30,5 @@ The item types are as follows:
 * Walk - type 9 (Surrogate walk)
 * Film - type 10 (A short movie)
 
+Note: When a data set is available in both Gmap and Amap formats, the item name of the Gmap version ends with a full-stop.
+
