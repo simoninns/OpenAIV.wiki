@@ -146,9 +146,9 @@ As this is very confusing(!) here is some sample debug showing the header and la
 ```
 Dataset header:
 Debug: numberOfVariables = 3
-Debug: Variable #0 has a dimension of 2
-Debug: Variable #1 has a dimension of 7
-Debug: Variable #2 has a dimension of 2
+Debug: Variable #0 (byte 2) has a dimension of 2
+Debug: Variable #1 (byte 3) has a dimension of 7
+Debug: Variable #2 (byte 4) has a dimension of 2
 Debug: dataAreaByteOffset = 798
 ...
 Debug: Chart label 0 is "ULSTER DEFENCE REGIMENT:NORTHERN IRELAND"
