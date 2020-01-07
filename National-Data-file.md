@@ -99,6 +99,36 @@ bool longCaptionFlag = (lengthBitAndNumberOfPictures & 0x8000) ? true : false;
 Data set records are collections of related data that can be represented using charts.  Note that this does not include mappable data sets (data that can be represented geographically); as that has it's own type.
 
 ## Data structure
+The data set records are variable length records based on the number of variables and the amount of data:
+
+* 000: 28 bytes - dataset header
+* 028: 1 byte - number of dimensions/variables
+* 029: 24 bytes - unused?
+* 054: 4 bytes - offset to data area
+* 058: 1 byte - datum size
+* 059: 1 byte - additive flag
+* 060: 4 bytes - normalizing factor
+* 064: 1 byte - normalizing type flag
+* 065: 1 byte - scaling factor type flag
+* 066: 10 bytes - supported chart type flags (10 flags)
+* 076: 1 byte - default display method
+* 077: 3 bytes - colour set
+
+Each field represents the following information:
+
+* dataset header - unused
+* number of dimensions/variables - Number of variables in the dataset
+* offset to data area - The byte offset to the data area
+* datum size - Number of bytes per datum in the data area (1,2 or 4)
+* Flag indicating if the data is additive (>0) / non-additive (=0)
+* normalizing factor - The normalizing factor
+* normalizing type flag - Should the data be normalized by multiplication or division by the normalizing factor? - ASCII 77 ('M') Multiply or ASCII 13 ('D') Divide
+* scaling factor type flag - ASCII 69 ('E') indicates exponent and ASCII 32 (' ') indicates value
+* supported chart type flags - 10 Flags indicating which types of chart are appropriate for the dataset
+* default display method - The default type of chart to use for the dataset
+* colour set - The Colour set to use for the chart (not sure how to interpret this - notes say "BBC Colours")
+
+## Data structure
 TBA
 
 ### Chart types
