@@ -130,6 +130,17 @@ Each field represents the following information:
 * default display method - The default type of chart to use for the dataset (see chart types below)
 * colour set - The Colour set to use for the chart (not sure how to interpret this - notes say "BBC Colours")
 
+### Chart and variable labels
+The 25 bytes of 'number of dimensions/variables' each represent a possible variable (if non-zero) - and the non-zero value represents the number of dimensions available.  So for example, the variable 'YEAR' might have 4 dimensions '1980', '1981', '1982' and '1983'.  The exceptions are the first 2 bytes of the 25, which seem to have no meaning; the variable dimensions start at byte 2.
+
+The non-zero value gives the number of labels available, not including the label header; so, following the example above, the value for the years variable would be 4, but there would be 5 labels:
+
+    YEARS, 1980, 1981, 1982 and 1983.
+
+In addition, before the variable dimension labels begin, there are 3 chart labels.
+
+Each label is a BCPL string of 42 characters (a fixed length field in the record), the first byte gives the length of the string and the last byte of the string is the abbreviation used by the charting software ("A", "B", etc.). Note that chart labels and variable labels do not have abbreviations (on the actual dimension names do.
+
 ### Chart types
 The possible types of charts used to represent the data sets are as follows:
 
