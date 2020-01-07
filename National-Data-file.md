@@ -104,8 +104,7 @@ The data set records are variable length records based on the number of variable
 The dataset header is 28 bytes long and is followed by the 56 byte data chart header (total 84 bytes):
 
 * 000-027: 28 bytes - dataset header
-* 028: 1 byte - number of dimensions/variables
-* 029: 24 bytes - unused?
+* 028: 25 bytes - number of dimensions/variables
 * 054: 4 bytes - offset to data area
 * 058: 1 byte - datum size
 * 059: 1 byte - additive flag
@@ -120,7 +119,7 @@ The dataset header is 28 bytes long and is followed by the 56 byte data chart he
 Each field represents the following information:
 
 * dataset header - unused
-* number of dimensions/variables - Number of variables in the dataset
+* number of dimensions/variables - Number of variables in the dataset (represented by each non-zero byte) - dimensions in the variables (represented by the value of the non-zero bytes)
 * offset to data area - The byte offset to the data area
 * datum size - Number of bytes per datum in the data area (1,2 or 4)
 * Flag indicating if the data is additive (>0) / non-additive (=0)
