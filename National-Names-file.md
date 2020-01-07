@@ -21,8 +21,8 @@ Note: itemname is a BCPL format string.  The first byte indicates the length of 
 
 The item types are as follows:
 
-* Gmap - type 1 (data map)
-* Amap - type 3 (data map)
+* Gmap - type 1 (Grid-mappable data)
+* Amap - type 3 (Areal-mappable data)
 * Data - type 4 (chart)
 * Plan - type 5 (not used)
 * Text - type 6 and 7 (essay)
