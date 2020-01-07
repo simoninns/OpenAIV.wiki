@@ -23,10 +23,10 @@ The item types are as follows:
 
 * Gmap - type 1 (Grid-mappable data)
 * Amap - type 3 (Areal-mappable data)
-* Data - type 4 (chart)
+* Data - type 4 (Tabular data (chart))
 * Plan - type 5 (not used)
-* Text - type 6 and 7 (essay)
-* Pic. - type 8 (photo)
-* Walk - type 9
-* Film - type 10
+* Text - type 6 and 7 (text essay)
+* Pic. - type 8 (Picture set (a collection of photographs))
+* Walk - type 9 (Surrogate walk)
+* Film - type 10 (A short movie)
 
