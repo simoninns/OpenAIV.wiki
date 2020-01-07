@@ -125,7 +125,7 @@ Each field represents the following information:
 * normalizing type flag - Should the data be normalized by multiplication or division by the normalizing factor? - ASCII 77 ('M') Multiply or ASCII 13 ('D') Divide
 * scaling factor type flag - ASCII 69 ('E') indicates exponent and ASCII 32 (' ') indicates value
 * supported chart type flags - 10 Flags indicating which types of chart are appropriate for the dataset
-* default display method - The default type of chart to use for the dataset
+* default display method - The default type of chart to use for the dataset (see chart types below)
 * colour set - The Colour set to use for the chart (not sure how to interpret this - notes say "BBC Colours")
 
 ## Data structure
@@ -146,22 +146,6 @@ The possible types of charts used to represent the data sets are as follows:
 * 10 Multi-line Time Series Line Graph
 
 # Notes:
-```
-   // Byte offsets into G.nc.area for variables in dataset header
-
-   m.nc.vars   = 0   // Number of dimensions/variables
-   m.nc.datoff = 26  // Byte offset to data area
-   m.nc.dsize  = 30  // Data size (1,2 or 4)
-   m.nc.add    = 31  // Flag
-   m.nc.norm   = 32  // Normalising factor for values
-   m.nc.s.f    = 36  // 'M' or 'D' - multiply or divide by norm. fact
-   m.nc.sfe    = 37  // 'E' or ' ': exponent or value: scaling factor
-   m.nc.dm     = 42  // 10 bytes: list of available display methods
-   m.nc.defdis = 52  // Default display method
-   m.nc.colset = 53  // 3 bytes: colour set for dataset: BBC colours
-   m.nc.labels.b = 56 // Start of label region
-```
-
 Data is additive when different values recorded in the set of data can be added together to produce a meaningful total.  Data is non-additive when adding up values from the set is not meaningful.
 
 # Mappable data set records
