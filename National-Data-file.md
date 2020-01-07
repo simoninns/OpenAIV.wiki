@@ -142,7 +142,7 @@ The possible types of charts used to represent the data sets are as follows:
 * 9  Scattergram - not implemented
 * 10 Multi-line Time Series Line Graph
 
-# Notes:
+### Notes:
 Data is additive when different values recorded in the set of data can be added together to produce a meaningful total.  Data is non-additive when adding up values from the set is not meaningful.
 
 # Mappable data set records
