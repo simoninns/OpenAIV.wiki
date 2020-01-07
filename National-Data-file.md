@@ -139,7 +139,36 @@ The non-zero value gives the number of labels available, not including the label
 
 In addition, before the variable dimension labels begin, there are 3 chart labels.
 
-Each label is a BCPL string of 42 characters (a fixed length field in the record), the first byte gives the length of the string and the last byte of the string is the abbreviation used by the charting software ("A", "B", etc.). Note that chart labels and variable labels do not have abbreviations (on the actual dimension names do.
+Each label is a BCPL string of 42 characters (a fixed length field in the record), the first byte gives the length of the string and the last byte of the string is the abbreviation used by the charting software ("A", "B", etc.). Note that chart labels and variable labels do not have abbreviations (only the actual dimension names do).
+
+As this is very confusing(!) here is some sample debug showing the header and labels being decoded:
+
+```
+Dataset header:
+Debug: numberOfVariables = 3
+Debug: Variable #0 has a dimension of 2
+Debug: Variable #1 has a dimension of 7
+Debug: Variable #2 has a dimension of 2
+Debug: dataAreaByteOffset = 798
+...
+Debug: Chart label 0 is "ULSTER DEFENCE REGIMENT:NORTHERN IRELAND"
+Debug: Chart label 1 is "U.D.R. MEMBERS"
+Debug: Chart label 2 is ""
+Debug: Variable 0 header is "FULL/PART TIME"
+Debug:   Label #0: "A" = "FULL TIME"
+Debug:   Label #1: "B" = "PART TIME"
+Debug: Variable 1 header is "YEAR"
+Debug:   Label #0: "A" = "1978"
+Debug:   Label #1: "B" = "1979"
+Debug:   Label #2: "C" = "1980"
+Debug    Label #3: "D" = "1981"
+Debug:   Label #4: "E" = "1982"
+Debug:   Label #5: "F" = "1983"
+Debug:   Label #6: "G" = "1984"
+Debug: Variable 2 header is "SEX"
+Debug:   Label #0: "M" = "MALE"
+Debug:   Label #1: "F" = "FEMALE"
+```
 
 ### Chart types
 The possible types of charts used to represent the data sets are as follows:
