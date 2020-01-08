@@ -203,6 +203,19 @@ The data point value (after scaling) is based on the status of the two flags:
 * multiply / value: value = value * normalizing factor
 * divide / value: value = value / normalizing factor
 
+The data points are organised according to the available variables and the dimensions of each variable. For example, if there are two variables BOB and YEAR and BOB has 2 dimensions MALE, FEMALE and YEAR has 3 dimensions 1980, 1981, 1982 then the data point sequence would be as follows:
+
+* (MALE)
+  * 1980 = x1
+  * 1981 = x2
+  * 1982 = x3
+* (FEMALE)
+  * 1980 = x4
+  * 1981 = x5
+  * 1982 = x6
+
+So the total number of data points for the chart would be = 2 * 3 = 6. 
+
 ### Notes:
 Data is additive when different values recorded in the set of data can be added together to produce a meaningful total.  Data is non-additive when adding up values from the set is not meaningful.
 
