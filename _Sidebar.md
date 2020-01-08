@@ -9,7 +9,7 @@
         - [Essay](National-Data-file-essay)
         - [Picture set](National-Data-file-pictureset)
         - [Chart data](National-Data-file-dataset)
-        - [Mappable data](National-Data-file-mappables)
+        - [Mappable data](National-Data-file-mappableset)
     - [Gallery file](National-Gallery-file)
     - [Gazetteer file](National-Gazetteer-file)
     - [Hierarchy file](National-Hierarchy-file)
