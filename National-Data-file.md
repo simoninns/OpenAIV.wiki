@@ -31,4 +31,4 @@ Please click on the following links for details of the supported record types in
 * [Essay records](National-Data-file-essay)
 * [Picture set records](National-Data-file-pictureset)
 * [Chart data set records](National-Data-file-dataset)
-* [Mappable data set records](National-Data-file-mappables)
+* [Mappable data set records](National-Data-file-mappableset)
