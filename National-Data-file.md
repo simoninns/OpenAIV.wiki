@@ -115,6 +115,7 @@ The dataset header is 28 bytes long and is followed by the 56 byte data chart he
 * 070: 10 bytes - supported chart type flags (10 flags)
 * 080: 1 byte - default display method
 * 081: 3 bytes - colour set
+* 084: variable length - data points
 
 Each field represents the following information:
 
@@ -129,6 +130,7 @@ Each field represents the following information:
 * supported chart type flags - 10 Flags indicating which types of chart are appropriate for the dataset
 * default display method - The default type of chart to use for the dataset (see chart types below)
 * colour set - The Colour set to use for the chart (not sure how to interpret this - notes say "BBC Colours")
+* data points - see below
 
 ### Chart and variable labels
 The 25 bytes of 'number of dimensions/variables' each represent a possible variable (if non-zero) - and the non-zero value represents the number of dimensions available.  So for example, the variable 'YEAR' might have 4 dimensions '1980', '1981', '1982' and '1983'.  The exceptions are the first 2 bytes of the 25, which seem to have no meaning; the variable dimensions start at byte 2.
@@ -183,6 +185,23 @@ The possible types of charts used to represent the data sets are as follows:
 * 8  Single line Time Series Line Graph
 * 9  Scattergram - not implemented
 * 10 Multi-line Time Series Line Graph
+
+### Data points
+
+The data points are sequential and each data point is X bytes where X is represented by the 'datum size' field in the chart header.
+
+The data points are also scaled according to the following chart header fields:
+
+* normalizing factor
+* normalizing type flag (multiply or divide)
+* scaling factor type flag (exponent or value)
+
+The data point value (after scaling) is based on the status of the two flags:
+
+* multiply / exponent: value = value * 10^normalizing factor
+* divide / exponent: value = value / 10^normalizing factor
+* multiply / value: value = value * normalizing factor
+* divide / value: value = value / normalizing factor
 
 ### Notes:
 Data is additive when different values recorded in the set of data can be added together to produce a meaningful total.  Data is non-additive when adding up values from the set is not meaningful.
