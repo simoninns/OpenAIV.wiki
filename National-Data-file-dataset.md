@@ -107,18 +107,79 @@ The data point value (after scaling) is based on the status of the two flags:
 * multiply / value: value = value * normalizing factor
 * divide / value: value = value / normalizing factor
 
-The data points are organised according to the available variables and the dimensions of each variable. For example, if there are two variables BOB and YEAR and BOB has 2 dimensions MALE, FEMALE and YEAR has 3 dimensions 1980, 1981, 1982 then the data point sequence would be as follows:
+The data points are organised according to the available variables and the dimensions of each variable. The following debug output shows a dataset being decoded into the component data points:
 
-* (MALE)
-  * 1980 = x1
-  * 1981 = x2
-  * 1982 = x3
-* (FEMALE)
-  * 1980 = x4
-  * 1981 = x5
-  * 1982 = x6
+```
+Generating data view in table widget
+  Dataset name: "CIVILIAN DEFENCE STAFF"
+  Primary unit: "STAFF"
+  Total data points: 56
+  Primary variable: "AREA OF EMPLOYMENT"
 
-So the total number of data points for the chart would be = 2 * 3 = 6. 
+DP 0 :  "UNITED KINGDOM (EXCL. ROYAL ORDNANCE) - 1979 - NON-INDUSTRIAL - dataPoint = 1098000.00"
+DP 1 :  "ROYAL ORDNANCE FACTORIES - 1979 - NON-INDUSTRIAL - dataPoint = 59000.00"
+DP 2 :  "OVERSEAS - 1979 - NON-INDUSTRIAL - dataPoint = 49000.00"
+DP 3 :  "LOCALLY ENGAGED - 1979 - NON-INDUSTRIAL - dataPoint = 112000.00"
+DP 4 :  "UNITED KINGDOM (EXCL. ROYAL ORDNANCE) - 1980 - NON-INDUSTRIAL - dataPoint = 1078000.00"
+DP 5 :  "ROYAL ORDNANCE FACTORIES - 1980 - NON-INDUSTRIAL - dataPoint = 59000.00"
+DP 6 :  "OVERSEAS - 1980 - NON-INDUSTRIAL - dataPoint = 48000.00"
+DP 7 :  "LOCALLY ENGAGED - 1980 - NON-INDUSTRIAL - dataPoint = 110000.00"
+DP 8 :  "UNITED KINGDOM (EXCL. ROYAL ORDNANCE) - 1981 - NON-INDUSTRIAL - dataPoint = 1031000.00"
+DP 9 :  "ROYAL ORDNANCE FACTORIES - 1981 - NON-INDUSTRIAL - dataPoint = 58000.00"
+DP 10 :  "OVERSEAS - 1981 - NON-INDUSTRIAL - dataPoint = 46000.00"
+DP 11 :  "LOCALLY ENGAGED - 1981 - NON-INDUSTRIAL - dataPoint = 109000.00"
+DP 12 :  "UNITED KINGDOM (EXCL. ROYAL ORDNANCE) - 1982 - NON-INDUSTRIAL - dataPoint = 982000.00"
+DP 13 :  "ROYAL ORDNANCE FACTORIES - 1982 - NON-INDUSTRIAL - dataPoint = 54000.00"
+DP 14 :  "OVERSEAS - 1982 - NON-INDUSTRIAL - dataPoint = 45000.00"
+DP 15 :  "LOCALLY ENGAGED - 1982 - NON-INDUSTRIAL - dataPoint = 107000.00"
+DP 16 :  "UNITED KINGDOM (EXCL. ROYAL ORDNANCE) - 1983 - NON-INDUSTRIAL - dataPoint = 963000.00"
+DP 17 :  "ROYAL ORDNANCE FACTORIES - 1983 - NON-INDUSTRIAL - dataPoint = 51000.00"
+DP 18 :  "OVERSEAS - 1983 - NON-INDUSTRIAL - dataPoint = 42000.00"
+DP 19 :  "LOCALLY ENGAGED - 1983 - NON-INDUSTRIAL - dataPoint = 105000.00"
+DP 20 :  "UNITED KINGDOM (EXCL. ROYAL ORDNANCE) - 1984 - NON-INDUSTRIAL - dataPoint = 930000.00"
+DP 21 :  "ROYAL ORDNANCE FACTORIES - 1984 - NON-INDUSTRIAL - dataPoint = 53000.00"
+DP 22 :  "OVERSEAS - 1984 - NON-INDUSTRIAL - dataPoint = 42000.00"
+DP 23 :  "LOCALLY ENGAGED - 1984 - NON-INDUSTRIAL - dataPoint = 101000.00"
+DP 24 :  "UNITED KINGDOM (EXCL. ROYAL ORDNANCE) - 1985 - NON-INDUSTRIAL - dataPoint = 933000.00"
+DP 25 :  "ROYAL ORDNANCE FACTORIES - 1985 - NON-INDUSTRIAL - dataPoint = 0.00"
+DP 26 :  "OVERSEAS - 1985 - NON-INDUSTRIAL - dataPoint = 41000.00"
+DP 27 :  "LOCALLY ENGAGED - 1985 - NON-INDUSTRIAL - dataPoint = 104000.00"
+DP 28 :  "UNITED KINGDOM (EXCL. ROYAL ORDNANCE) - 1979 - INDUSTRIAL - dataPoint = 1085000.00"
+DP 29 :  "ROYAL ORDNANCE FACTORIES - 1979 - INDUSTRIAL - dataPoint = 171000.00"
+DP 30 :  "OVERSEAS - 1979 - INDUSTRIAL - dataPoint = 15000.00"
+DP 31 :  "LOCALLY ENGAGED - 1979 - INDUSTRIAL - dataPoint = 271000.00"
+DP 32 :  "UNITED KINGDOM (EXCL. ROYAL ORDNANCE) - 1980 - INDUSTRIAL - dataPoint = 1040000.00"
+DP 33 :  "ROYAL ORDNANCE FACTORIES - 1980 - INDUSTRIAL - dataPoint = 159000.00"
+DP 34 :  "OVERSEAS - 1980 - INDUSTRIAL - dataPoint = 14000.00"
+DP 35 :  "LOCALLY ENGAGED - 1980 - INDUSTRIAL - dataPoint = 255000.00"
+DP 36 :  "UNITED KINGDOM (EXCL. ROYAL ORDNANCE) - 1981 - INDUSTRIAL - dataPoint = 998000.00"
+DP 37 :  "ROYAL ORDNANCE FACTORIES - 1981 - INDUSTRIAL - dataPoint = 150000.00"
+DP 38 :  "OVERSEAS - 1981 - INDUSTRIAL - dataPoint = 13000.00"
+DP 39 :  "LOCALLY ENGAGED - 1981 - INDUSTRIAL - dataPoint = 244000.00"
+DP 40 :  "UNITED KINGDOM (EXCL. ROYAL ORDNANCE) - 1982 - INDUSTRIAL - dataPoint = 936000.00"
+DP 41 :  "ROYAL ORDNANCE FACTORIES - 1982 - INDUSTRIAL - dataPoint = 140000.00"
+DP 42 :  "OVERSEAS - 1982 - INDUSTRIAL - dataPoint = 12000.00"
+DP 43 :  "LOCALLY ENGAGED - 1982 - INDUSTRIAL - dataPoint = 241000.00"
+DP 44 :  "UNITED KINGDOM (EXCL. ROYAL ORDNANCE) - 1983 - INDUSTRIAL - dataPoint = 885000.00"
+DP 45 :  "ROYAL ORDNANCE FACTORIES - 1983 - INDUSTRIAL - dataPoint = 134000.00"
+DP 46 :  "OVERSEAS - 1983 - INDUSTRIAL - dataPoint = 14000.00"
+DP 47 :  "LOCALLY ENGAGED - 1983 - INDUSTRIAL - dataPoint = 233000.00"
+DP 48 :  "UNITED KINGDOM (EXCL. ROYAL ORDNANCE) - 1984 - INDUSTRIAL - dataPoint = 825000.00"
+DP 49 :  "ROYAL ORDNANCE FACTORIES - 1984 - INDUSTRIAL - dataPoint = 136000.00"
+DP 50 :  "OVERSEAS - 1984 - INDUSTRIAL - dataPoint = 14000.00"
+DP 51 :  "LOCALLY ENGAGED - 1984 - INDUSTRIAL - dataPoint = 224000.00"
+DP 52 :  "UNITED KINGDOM (EXCL. ROYAL ORDNANCE) - 1985 - INDUSTRIAL - dataPoint = 804000.00"
+DP 53 :  "ROYAL ORDNANCE FACTORIES - 1985 - INDUSTRIAL - dataPoint = 0.00"
+DP 54 :  "OVERSEAS - 1985 - INDUSTRIAL - dataPoint = 12000.00"
+DP 55 :  "LOCALLY ENGAGED - 1985 - INDUSTRIAL - dataPoint = 224000.00"
+
+Result for "AREA OF EMPLOYMENT"
+"UNITED KINGDOM (EXCL. ROYAL ORDNANCE)" = "13588000.00"
+"ROYAL ORDNANCE FACTORIES" = "1224000.00"
+"OVERSEAS" = "407000.00"
+"LOCALLY ENGAGED" = "2440000.00"
+Datasum = "17659000.00"
+```
 
 ### Notes:
 Data is additive when different values recorded in the set of data can be added together to produce a meaningful total.  Data is non-additive when adding up values from the set is not meaningful.
