@@ -94,4 +94,14 @@ $(  let v = vec 1   // to take a double word quantity
     g.nw!m.syslev := r(29)
     g.nw!vrestore := true      // video needs restoring after data access
 $)
+
+(from the NW header file)
+vrestore = -7     // set true if video needs restoring
+ltable = -8       // g.nw!ltable is the 'link' table
+ctable = -9       // g.nw!ctable is the control table
+ptable = -10      // g.nw!ptable is the plan table
+dtable = -11      // g.nw!dtable is the detail table
+m.baseview = -12  // first frame of the views
+m.baseplan = -13  // first frame of the plans
+m.syslev = -14    // value 1 means 'gallery'
 ```
