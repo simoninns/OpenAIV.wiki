@@ -10,6 +10,7 @@
         - [Picture set](National-Data-file-pictureset)
         - [Chart data](National-Data-file-dataset)
         - [Mappable data](National-Data-file-mappableset)
+        - [Walk](National-Data-file-walk)
     - [Gallery file](National-Gallery-file)
     - [Gazetteer file](National-Gazetteer-file)
     - [Hierarchy file](National-Hierarchy-file)
