@@ -5,10 +5,10 @@ The data file contains a number of different record types:
 * Picture set records (Pic.)
 * Chart data set records (Data)
 * Mappable data set records (Maps (Gmap and Amap))
+* Walk records (Walk)
 
 Also (possibly - need to confirm):
 
-* Walk records (Walk)
 * Film records (Film)
 
 # File name
@@ -32,3 +32,4 @@ Please click on the following links for details of the supported record types in
 * [Picture set records](National-Data-file-pictureset)
 * [Chart data set records](National-Data-file-dataset)
 * [Mappable data set records](National-Data-file-mappableset)
+* [Walk records](National-Data-file-walk)
