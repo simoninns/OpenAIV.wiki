@@ -1,6 +1,6 @@
 # Supported operating system
 
-Open-AIV is designed for (and tested on) Ubuntu 18.04 LTS.  It may be possible to compile and run OpenAIV in other environments however this is not supported nor tested by the project.  For first-time users it is *highly* recommended that you install the recommended environment; if a bare-metal installation is not available, you can use tools such as virtualbox to install OpenAIV in a virtual machine.
+Open-AIV is designed for (and tested on) Ubuntu 21.04 LTS.  It may be possible to compile and run OpenAIV in other environments however this is not supported nor tested by the project.  For first-time users it is *highly* recommended that you install the recommended environment; if a bare-metal installation is not available, you can use tools such as virtualbox to install OpenAIV in a virtual machine.
 
 # System requirements
 
@@ -15,6 +15,8 @@ Before attempting to install OpenAIV ensure you have a sane (preferably fresh) U
 # Installation
 
 To install OpenAIV enter the following commands into a command terminal in the order shown (you will need root access to the machine via the sudo command to perform the installation):
+
+`sudo apt install libqt5charts5-dev qtmultimedia5-dev`
 
 `mkdir ~/github`
 
